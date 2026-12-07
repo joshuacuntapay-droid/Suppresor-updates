@@ -1,0 +1,9 @@
+{
+  "version": "1.1.1",
+  "url": "https://github.com/joshuacuntapay-droid/Suppresor-updates/releases/download/v1.1.1/Suppresor-1.1.1.zip",
+  "sha256": "78ae8116ecbe785af31565dc313aba2cdd09d98fe19e70928a270c636973a3f1",
+  "size": 109425661,
+  "notes": "Fixes the misleading 'could not check for updates' message and makes update errors easier to understand.",
+  "required": false,
+  "released": "2026-12-07"
+}
